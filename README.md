@@ -1,1 +1,1 @@
-# af-detection-cnn
+# AF-Detection-CNN
